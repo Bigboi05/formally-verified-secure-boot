@@ -1,0 +1,14 @@
+name = "secure_boot_demo"
+description = ""
+version = "0.1.0-dev"
+
+authors = ["Ikechukwu Okoro"]
+maintainers = ["Ikechukwu Okoro <example@example.com>"]
+licenses = "MIT OR Apache-2.0 WITH LLVM-exception"
+website = ""
+tags = []
+
+executables = ["secure_boot_demo"]
+
+[[depends-on]]
+gnatprove = "^16.1.0"
